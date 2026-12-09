@@ -66,3 +66,4 @@ The bundle URL only changes when a file under `assets/` changes, so touch one (f
 1. **`cloudflare-geo-report.php`**: Adds the visitor's country to each report (`report.before_store`). Needs Cloudflare proxy.
 2. **`cloudflare-panel-country-allowlist.php`**: Blocks `/api` requests from countries not on the list (`request.before`). Needs Cloudflare proxy.
 3. **`email-usernames.php`**: Uses email as the username on signup and in the installer (`auth.username_rule`).
+4. **[`oidc-login/`](oidc-login/README.md)**: Sign in with Microsoft Entra ID, Google, Keycloak or any OpenID Connect provider, optionally instead of passwords (`route.public`, `route.api`, `panel.scripts`).
